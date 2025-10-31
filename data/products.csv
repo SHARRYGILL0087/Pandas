@@ -1,0 +1,6 @@
+product_id,name,category,price,in_stock
+P001,Laptop Pro 13,Electronics,1200.0,True
+P002,Organic Coffee Beans,Grocery,15.99,True
+P003,Stainless Steel Water Bottle,Home Goods,25.5,False
+P004,Bluetooth Headphones Z10,Electronics,99.99,True
+P005,Fitness Tracker Watch,Wearables,75.0,True
